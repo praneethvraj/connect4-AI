@@ -56,7 +56,7 @@ But in large environments like **Connect 4**:
 ### 🔁 Clone the Repository
 
 ```bash
-git clone ...link
+git clone https://github.com/praneethvraj/connect4-AI.git
 cd Foldername
 
 
